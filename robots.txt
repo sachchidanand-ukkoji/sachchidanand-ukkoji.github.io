@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sachchidanand-ukkoji.github.io/sitemap-index.xml
